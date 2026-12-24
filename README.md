@@ -47,6 +47,7 @@ Language models, entity recognition engines, and domain-adapted LLMs fine-tuned 
 Architectures, rule engines, and predictive analytics tools for integrating AI inferences into clinical workflows and EHR interfaces.
 
 - [Fast-Path-CDS](https://github.com/cds-hooks) — CDS Hooks implementation guide for triggering AI-driven decision support cards within electronic health record systems.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Multilingual clinical reference platform with 60 browser-private calculators (60/60 via zero-auth Read-Only Remote MCP), 52 evidence-based health quizzes across 28 specialties, 134,700+ Vietnam medical facilities, and 5 installable `SKILL.md` clinical workflows (educational reference only, Zero-PHI).
 - [OpenCDS Engine](https://github.com/opencds) — Multi-platform clinical decision support engine providing standards-based inference capabilities over patient data.
 
 ## Open Datasets & Benchmarks
