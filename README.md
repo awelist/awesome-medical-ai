@@ -1,28 +1,26 @@
-# Awesome Medical AI [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome Medical AI
 
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+
+## Table of Contents
+
+- [Medical Imaging & Computer Vision](#medical-imaging-computer-vision)
+- [Biomedical NLP & Medical LLMs](#biomedical-nlp-medical-llms)
+- [Clinical Decision Support Systems](#clinical-decision-support-systems)
+- [Open Datasets & Benchmarks](#open-datasets-benchmarks)
+  - [Radiology & Imaging Datasets](#radiology-imaging-datasets)
+  - [Clinical Text & Multimodal Benchmarks](#clinical-text-multimodal-benchmarks)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 > A curated list of resources for medical AI, clinical deep learning, medical image analysis, biomedical natural language processing, and diagnostic algorithm frameworks.
 
 Medical artificial intelligence applies machine learning, computer vision, and foundation models to clinical imaging, genomic sequencing, pathology, and decision support systems to enhance diagnostic accuracy and care delivery. This list is intended for medical AI researchers, clinical data scientists, biomedical engineers, and healthcare software developers.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
-
-## Contents
-
-- [Medical Imaging & Computer Vision](#medical-imaging--computer-vision)
-- [Biomedical NLP & Medical LLMs](#biomedical-nlp--medical-llms)
-- [Clinical Decision Support Systems](#clinical-decision-support-systems)
-- [Open Datasets & Benchmarks](#open-datasets--benchmarks)
-  - [Radiology & Imaging Datasets](#radiology--imaging-datasets)
-  - [Clinical Text & Multimodal Benchmarks](#clinical-text--multimodal-benchmarks)
-- [Related Awesome Lists](#related-awesome-lists)
 
 ## Medical Imaging & Computer Vision
 
@@ -78,4 +76,4 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
